@@ -1,0 +1,12 @@
+export const DEFAULT_SETTINGS = { focusMinutes: 25, breakMinutes: 5 };
+export const BREAKS_PER_ARTWORK = 10;
+export const TIMER_ALARM = "live-art-phase";
+export const LOCAL_STATE_KEY = "timerState";
+export const SESSION_ART_KEY = "currentArtwork";
+export const RECENT_ART_KEY = "recentArtworkIds";
+export const LAST_ART_KEY = "lastArtworkId";
+export const BREAK_PHASES = new Set(["BREAK_REVEALING", "BREAK_RUNNING", "BREAK_EXITING"]);
+export const DEV_FOCUS_MS = 15_000;
+export const DEV_BREAK_MS = 30_000;
+export const REVEAL_MS = 27_000;
+export const DEV_REVEAL_MS = 8_000;

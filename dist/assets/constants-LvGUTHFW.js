@@ -1,0 +1,1 @@
+const s={focusMinutes:25,breakMinutes:5},t=10,E="live-art-phase",A="timerState",R="currentArtwork",_="recentArtworkIds",a="lastArtworkId",T=new Set(["BREAK_REVEALING","BREAK_RUNNING","BREAK_EXITING"]);export{T as B,s as D,a as L,_ as R,R as S,E as T,A as a,t as b};

@@ -1,0 +1,2 @@
+import { describe,expect,it } from "vitest";import { generatePaintMarks } from "../shared/seeded-random";import { revealFraction } from "../shared/timer-state-machine";
+describe("reveal",()=>{it("is cumulative",()=>expect(revealFraction(3)).toBeGreaterThan(revealFraction(2)));it("same seed is identical",()=>expect(generatePaintMarks("a")).toEqual(generatePaintMarks("a")));it("different seeds differ",()=>expect(generatePaintMarks("a")).not.toEqual(generatePaintMarks("b")))});
